@@ -19,12 +19,16 @@ export default function GalleryItem({ item, onOpen }: GalleryItemProps) {
       className="relative group cursor-pointer overflow-hidden rounded-lg border border-reggae-gold/20 hover:border-reggae-gold/40 transition-all"
       onClick={() => onOpen(item)}
     >
-      <div className="relative aspect-square">
+      <div className="relative aspect-square overflow-hidden">
         <Image
           src={item.media_url}
           alt={item.caption}
           fill
-          className="object-cover group-hover:scale-110 transition-transform duration-300"
+          className={`object-cover group-hover:scale-110 transition-transform duration-300 ${
+            item.media_url === '/birth-nine-mile.png' || item.media_url === '/marriage-rita.png'
+              ? 'object-top scale-y-[1.67] origin-top'
+              : ''
+          }`}
         />
       </div>
       <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-end">
