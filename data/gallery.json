@@ -1,62 +1,62 @@
 [
   {
     "id": "1",
-    "media_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800",
+    "media_url": "/hero-bob-marley.png",
+    "caption": "Bob Marley - Pop art portrait",
+    "category": "Portrait"
+  },
+  {
+    "id": "2",
+    "media_url": "/biography-header.png",
+    "caption": "Bob Marley with rasta tam and denim jacket",
+    "category": "Portrait"
+  },
+  {
+    "id": "3",
+    "media_url": "/legacy-header.png",
     "caption": "Bob Marley performing live",
     "category": "Performance"
   },
   {
-    "id": "2",
-    "media_url": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800",
-    "caption": "Early days with The Wailers",
+    "id": "4",
+    "media_url": "/young-bob-marley.png",
+    "caption": "Young Bob Marley",
     "category": "Early Years"
   },
   {
-    "id": "3",
-    "media_url": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=800",
-    "caption": "Bob Marley in studio",
-    "category": "Studio"
-  },
-  {
-    "id": "4",
-    "media_url": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800",
-    "caption": "One Love Peace Concert",
-    "category": "Performance"
-  },
-  {
     "id": "5",
-    "media_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800",
-    "caption": "Bob Marley with family",
-    "category": "Personal"
+    "media_url": "/birth-nine-mile.png",
+    "caption": "Bob with his mother, Cedella Marley",
+    "category": "Early Years"
   },
   {
     "id": "6",
-    "media_url": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=800",
-    "caption": "Zimbabwe Independence Concert",
+    "media_url": "/bob-marley-and-wailers.png",
+    "caption": "Bob Marley & The Wailers",
     "category": "Performance"
   },
   {
     "id": "7",
-    "media_url": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800",
-    "caption": "Nine Mile, Jamaica",
-    "category": "Heritage"
-  },
-  {
-    "id": "8",
-    "media_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800",
-    "caption": "Bob Marley portrait",
-    "category": "Portrait"
-  },
-  {
-    "id": "9",
-    "media_url": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=800",
-    "caption": "Trench Town roots",
+    "media_url": "/formation-wailers.png",
+    "caption": "Early days with The Wailers",
     "category": "Early Years"
   },
   {
+    "id": "8",
+    "media_url": "/simmer-down-album.png",
+    "caption": "Simmer Down at Studio One - First hit",
+    "category": "Music"
+  },
+  {
+    "id": "9",
+    "media_url": "/marriage-rita.png",
+    "caption": "Bob and Rita Marley wedding",
+    "category": "Personal"
+  },
+  {
     "id": "10",
-    "media_url": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800",
-    "caption": "International tour",
-    "category": "Performance"
+    "media_url": "/death-burial.png",
+    "caption": "Bob Marley's funeral procession",
+    "category": "Legacy"
   }
 ]
