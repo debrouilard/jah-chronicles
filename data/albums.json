@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "title": "The Wailing Wailers",
+    "release_year": 1965,
+    "description": "The debut studio album by The Wailers, featuring early ska and rocksteady tracks that established the group's foundation.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "2",
+    "title": "Soul Rebels",
+    "release_year": 1970,
+    "description": "A landmark album featuring collaborations with Lee 'Scratch' Perry, showcasing the evolution from ska to reggae.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "3",
+    "title": "Catch a Fire",
+    "release_year": 1973,
+    "description": "The breakthrough album that introduced reggae to international audiences, featuring hits like 'Stir It Up' and 'Concrete Jungle'.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "4",
+    "title": "Burnin'",
+    "release_year": 1973,
+    "description": "A powerful album featuring classics like 'Get Up, Stand Up' and 'I Shot the Sheriff', showcasing Bob's political and social consciousness.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "5",
+    "title": "Natty Dread",
+    "release_year": 1974,
+    "description": "The first album credited to Bob Marley & The Wailers, featuring 'No Woman, No Cry' and 'Rebel Music (3 O'Clock Roadblock)'.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "6",
+    "title": "Rastaman Vibration",
+    "release_year": 1976,
+    "description": "A deeply spiritual album featuring 'Roots, Rock, Reggae' and 'War', reflecting Bob's Rastafarian beliefs and social commentary.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "7",
+    "title": "Exodus",
+    "release_year": 1977,
+    "description": "Recorded in London after an assassination attempt, featuring 'Exodus', 'Jamming', 'One Love', and 'Three Little Birds'. Considered one of the greatest albums of all time.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "8",
+    "title": "Kaya",
+    "release_year": 1978,
+    "description": "A more mellow, love-focused album featuring 'Is This Love' and 'Sun Is Shining', showcasing Bob's softer side.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "9",
+    "title": "Survival",
+    "release_year": 1979,
+    "description": "A politically charged album dedicated to Africa, featuring 'Zimbabwe', 'Africa Unite', and 'Survival'.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "10",
+    "title": "Uprising",
+    "release_year": 1980,
+    "description": "Bob Marley's final studio album released during his lifetime, featuring 'Could You Be Loved', 'Redemption Song', and 'Forever Loving Jah'.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": false
+  },
+  {
+    "id": "11",
+    "title": "Confrontation",
+    "release_year": 1983,
+    "description": "Posthumous release featuring previously unreleased tracks including 'Buffalo Soldier' and 'Chant Down Babylon'.",
+    "cover_image_url": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400",
+    "is_posthumous": true
+  }
+]
