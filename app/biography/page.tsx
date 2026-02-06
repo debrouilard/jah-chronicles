@@ -4,23 +4,38 @@ import Image from 'next/image'
 
 export default function Biography() {
   return (
-    <div className="min-h-screen py-12 px-4">
-      <div className="max-w-4xl mx-auto">
-        <h1 className="text-4xl md:text-5xl font-bold text-reggae-gold text-center mb-4">
-          Biography
-        </h1>
-        <p className="text-center text-gray-400 mb-12">
-          The Life and Journey of Bob Marley
-        </p>
+    <div className="min-h-screen">
+      {/* Header with background image */}
+      <section className="relative h-64 md:h-80 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="/biography-header.png"
+            alt="Bob Marley"
+            fill
+            className="object-cover opacity-60"
+            priority
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70" />
+        </div>
+        <div className="relative z-10 text-center px-4">
+          <h1 className="text-4xl md:text-6xl font-bold text-reggae-gold drop-shadow-2xl mb-2">
+            Biography
+          </h1>
+          <p className="text-xl text-gray-200">
+            The Life and Journey of Bob Marley
+          </p>
+        </div>
+      </section>
 
+      <div className="max-w-4xl mx-auto py-12 px-4">
         {/* Early Life */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold text-reggae-gold mb-6">Early Life</h2>
           <div className="bg-gray-800/50 rounded-lg p-6 border border-reggae-gold/20 mb-6">
             <div className="relative w-full h-64 mb-4 rounded overflow-hidden">
               <Image
-                src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800"
-                alt="Nine Mile, Jamaica"
+                src="/young-bob-marley.png"
+                alt="Young Bob Marley"
                 fill
                 className="object-cover"
               />

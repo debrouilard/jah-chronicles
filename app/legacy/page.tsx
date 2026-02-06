@@ -4,15 +4,30 @@ import Image from 'next/image'
 
 export default function Legacy() {
   return (
-    <div className="min-h-screen py-12 px-4">
-      <div className="max-w-4xl mx-auto">
-        <h1 className="text-4xl md:text-5xl font-bold text-reggae-gold text-center mb-4">
-          Legacy & Impact
-        </h1>
-        <p className="text-center text-gray-400 mb-12">
-          The Enduring Influence of Bob Marley
-        </p>
+    <div className="min-h-screen">
+      {/* Header with background image */}
+      <section className="relative h-64 md:h-80 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="/legacy-header.png"
+            alt="Bob Marley performing"
+            fill
+            className="object-cover opacity-60"
+            priority
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70" />
+        </div>
+        <div className="relative z-10 text-center px-4">
+          <h1 className="text-4xl md:text-6xl font-bold text-reggae-gold drop-shadow-2xl mb-2">
+            Legacy & Impact
+          </h1>
+          <p className="text-xl text-gray-200">
+            The Enduring Influence of Bob Marley
+          </p>
+        </div>
+      </section>
 
+      <div className="max-w-4xl mx-auto py-12 px-4">
         {/* Influence on Reggae */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold text-reggae-gold mb-6">Influence on Reggae and Global Music</h2>

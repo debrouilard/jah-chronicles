@@ -7,7 +7,7 @@ export async function GET() {
     const randomQuote = quotesData[Math.floor(Math.random() * quotesData.length)]
     
     return NextResponse.json({
-      hero_image_url: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=1200",
+      hero_image_url: "/hero-bob-marley.png",
       featured_quote: randomQuote
     })
   } catch (error) {

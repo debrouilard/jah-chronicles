@@ -35,7 +35,7 @@ export default function TimelineItem({ event, isLast }: TimelineItemProps) {
             src={event.media_url}
             alt={event.title}
             fill
-            className="object-cover"
+            className={`object-cover ${event.id === '1' || event.id === '5' ? 'object-top' : ''}`}
           />
         </div>
       </div>
